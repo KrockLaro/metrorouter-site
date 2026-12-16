@@ -217,7 +217,7 @@
       var to   = params.get('to')   || params.get('to_id')   || '';
       var depart = params.get('depart') || params.get('depart_at') || '';
 
-      var isRoute = (path === '/route' || path === '/route/') && from && to;
+      var isRoute = (path === '/route' || path === '/route/' || path === '/') && from && to;
 
       if (!isRoute) return;
 
