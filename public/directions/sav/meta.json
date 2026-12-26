@@ -1,0 +1,16 @@
+{
+  "id": "sav",
+  "name": "Савёловское направление",
+  "shortDescription": "Савёловское направление: 57 станций, от Савёловский вокзал до Савёлово.",
+  "stationCount": 57,
+  "branchCount": 2,
+  "lineIds": [
+    "sav",
+    "sav_dubna",
+    "sav_aero"
+  ],
+  "firstStation": "Савёловский вокзал",
+  "lastStation": "Савёлово",
+  "generatedAt": "2026-12-26T11:59:19.644Z",
+  "proseSource": "auto"
+}

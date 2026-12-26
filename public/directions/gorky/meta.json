@@ -1,0 +1,17 @@
+{
+  "id": "gorky",
+  "name": "Горьковское направление",
+  "shortDescription": "Горьковское направление: 58 станций, от Москва Курская до Владимир.",
+  "stationCount": 58,
+  "branchCount": 3,
+  "lineIds": [
+    "gorky",
+    "gorky_balashikha",
+    "gorky_zakharovo",
+    "gorky_elektrogorsk"
+  ],
+  "firstStation": "Москва Курская",
+  "lastStation": "Владимир",
+  "generatedAt": "2026-12-26T12:00:00.815Z",
+  "proseSource": "auto"
+}

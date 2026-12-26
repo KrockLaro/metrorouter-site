@@ -1,0 +1,16 @@
+{
+  "id": "kaz",
+  "name": "Рязанское направление",
+  "shortDescription": "Рязанское направление от Казанского вокзала до Рязани-1: 69 станций, 12 экспресс-остановок, парковки, Wi-Fi и тарифные зоны от 0.",
+  "stationCount": 82,
+  "branchCount": 2,
+  "lineIds": [
+    "kaz",
+    "kaz_ozery",
+    "kaz_ryazan2"
+  ],
+  "firstStation": "Казанский вокзал",
+  "lastStation": "Рязань-1",
+  "generatedAt": "2026-12-26T11:59:41.532Z",
+  "proseSource": "external"
+}

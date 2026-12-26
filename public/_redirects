@@ -1,0 +1,4 @@
+/route         /route/index.html 200
+/route/        /route/index.html 200
+/station/:id   /station/:id/index.html 200
+/direction/:id /directions/:id/index.html 200

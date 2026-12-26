@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Установка — Маршрутизатор</title>
+  <link rel="icon" href="/assets/icon.png" />
+  <style>
+    :root{--bg:#0F1115;--card:#1C1E24;--text:#fff;--muted:#8E8E93;--border:#2C2E34;--accent:#0A84FF;--ok:#34C759;--warn:#FF9500}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);padding:32px 18px 64px}
+    .wrap{max-width:680px;margin:0 auto}
+    h1{font-size:28px;margin:0 0 8px}
+    p.lead{color:var(--muted);line-height:1.55;margin:0 0 24px}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px;margin-bottom:14px}
+    .btn{display:block;padding:16px;border-radius:14px;font-size:16px;font-weight:700;text-align:center;text-decoration:none;border:none;cursor:pointer}
+    .btn-primary{background:linear-gradient(135deg,#1A73E8,#0A84FF);color:#fff}
+    .btn-secondary{background:transparent;color:#fff;border:1px solid var(--border);margin-top:10px}
+    .qr{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+    .qr img{width:160px;height:160px;background:#fff;border-radius:12px;padding:8px}
+    ol,ul{padding-left:20px;line-height:1.7;color:var(--muted);font-size:14px}
+    code{background:#111;border:1px solid var(--border);padding:1px 5px;border-radius:4px;font-size:13px}
+    .warn{background:rgba(255,149,0,.1);border:1px solid rgba(255,149,0,.35);border-radius:12px;padding:12px 14px;font-size:13px;color:#FFD18A;margin-top:12px;line-height:1.5}
+    .back{display:inline-block;margin-bottom:18px;color:var(--accent);text-decoration:none}
+    h2{font-size:18px;margin:0 0 10px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="/">← На главную</a>
+    <h1>Установка</h1>
+    <p class="lead">Приложение распространяется напрямую (APK) и через RuStore. Ниже — оба способа.</p>
+
+    <div class="card">
+      <h2>Скачать APK напрямую</h2>
+      <a class="btn btn-primary"
+   href="https://github.com/KrockLaro/metrorouter-site/releases/latest/download/metrorouter.apk"
+   target="_blank" rel="noopener">
+  Скачать APK
+</a>
+      <div class="warn">
+        Это APK не из магазина. При установке Android может показать предупреждение
+        «Неизвестный источник» или Google Play Protect — нажмите «Всё равно установить».
+        После установки обновления нужно ставить вручную (пока приложение не в RuStore).
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>По QR-коду</h2>
+      <div class="qr">
+        <img src="/assets/qr.png" alt="QR на страницу установки" />
+        <div style="flex:1;min-width:220px;font-size:13px;color:var(--muted);line-height:1.6">
+          Наведите камеру телефона — откроется эта страница. Нажмите «Скачать APK».
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Через RuStore</h2>
+      <p style="color:var(--muted);font-size:14px;line-height:1.6;margin:0 0 10px">Ссылка появится после публикации в RuStore.</p>
+      <a class="btn btn-secondary" href="https://www.rustore.ru/catalog/app/com.krocklaro.metrorouter" target="_blank" rel="noopener">Открыть в RuStore</a>
+    </div>
+
+    <div class="card">
+      <h2>Как установить APK</h2>
+      <ol>
+        <li>Нажмите «Скачать APK» — файл сохранится в <code>Загрузки</code>.</li>
+        <li>Откройте файл. Android спросит разрешение на установку из этого источника — разрешите для браузера/проводника.</li>
+        <li>Если Google Play Protect предупреждает — нажмите «Всё равно установить».</li>
+        <li>После установки откройте «Маршрутизатор».</li>
+      </ol>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "id": "riga",
+  "name": "Рижское направление",
+  "shortDescription": "Рижское направление: 47 станций, от Москва Курская до Шаховская.",
+  "stationCount": 47,
+  "branchCount": 0,
+  "lineIds": [
+    "riga"
+  ],
+  "firstStation": "Москва Курская",
+  "lastStation": "Шаховская",
+  "generatedAt": "2026-12-26T11:59:25.481Z",
+  "proseSource": "auto"
+}

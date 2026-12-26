@@ -1,0 +1,341 @@
+{
+  "id": "kaz",
+  "name": "Рязанское направление",
+  "firstStation": "Казанский вокзал",
+  "lastStation": "Рязань-1",
+  "stationCount": 69,
+  "stats": {
+    "total": 69,
+    "hubs": 1,
+    "express": 12,
+    "accessibleFull": 3,
+    "accessiblePartial": 66,
+    "withParking": 25,
+    "withWifi": 8,
+    "withWc": 14
+  },
+  "stationsSample": [
+    {
+      "name": "Казанский вокзал",
+      "zone": 0,
+      "express": true,
+      "hub": true,
+      "wheelchair": "full"
+    },
+    {
+      "name": "Электрозаводская",
+      "zone": 1,
+      "express": true,
+      "hub": false,
+      "wheelchair": "full"
+    },
+    {
+      "name": "Сортировочная",
+      "zone": 1,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Авиамоторная",
+      "zone": 2,
+      "express": true,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Андроновка",
+      "zone": 2,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Перово",
+      "zone": 2,
+      "express": false,
+      "hub": false,
+      "wheelchair": "full"
+    },
+    {
+      "name": "Плющево",
+      "zone": 2,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Вешняки",
+      "zone": 2,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Выхино",
+      "zone": 2,
+      "express": true,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Косино",
+      "zone": 2,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Ухтомская",
+      "zone": 3,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Люберцы-1",
+      "zone": 3,
+      "express": true,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Панки",
+      "zone": 3,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Томилино",
+      "zone": 4,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Красково",
+      "zone": 4,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Малаховка",
+      "zone": 4,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Удельная",
+      "zone": 4,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Быково",
+      "zone": 4,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Ильинская",
+      "zone": 4,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Отдых",
+      "zone": 5,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Кратово",
+      "zone": 5,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Есенинская",
+      "zone": 5,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Фабричная",
+      "zone": 5,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Раменское",
+      "zone": 5,
+      "express": true,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Ипподром",
+      "zone": 6,
+      "express": true,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Совхоз",
+      "zone": 6,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Загорново",
+      "zone": 6,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Бронницы",
+      "zone": 7,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Радуга",
+      "zone": 7,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Цибино (63 км)",
+      "zone": 7,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Белоозёрская",
+      "zone": 7,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Фаустово",
+      "zone": 8,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Золотово",
+      "zone": 8,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Виноградово",
+      "zone": 8,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Конобеево",
+      "zone": 9,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Трофимово (84 км)",
+      "zone": 9,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "88 км",
+      "zone": 10,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Воскресенск",
+      "zone": 10,
+      "express": true,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Лопатино",
+      "zone": 10,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    },
+    {
+      "name": "Шиферная",
+      "zone": 10,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial"
+    }
+  ],
+  "fareSamples": [
+    {
+      "from": "Комсомольская площадь",
+      "to": "Электрозаводская",
+      "rubles": 61
+    },
+    {
+      "from": "Комсомольская площадь",
+      "to": "Выхино",
+      "rubles": 100
+    },
+    {
+      "from": "Комсомольская площадь",
+      "to": "Удельная",
+      "rubles": 178
+    },
+    {
+      "from": "Комсомольская площадь",
+      "to": "Раменское",
+      "rubles": 217
+    },
+    {
+      "from": "Комсомольская площадь",
+      "to": "Фаустово",
+      "rubles": 334
+    },
+    {
+      "from": "Комсомольская площадь",
+      "to": "Лопатино",
+      "rubles": 412
+    },
+    {
+      "from": "Комсомольская площадь",
+      "to": "Коломна",
+      "rubles": 490
+    },
+    {
+      "from": "Комсомольская площадь",
+      "to": "Фруктовая",
+      "rubles": 646
+    }
+  ]
+}

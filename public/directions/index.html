@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Направления — Маршрутизатор</title>
+<meta name="description" content="Направления электричек Москвы и Подмосковья: ЦППК, МЦД, МЦК.">
+<link rel="icon" href="/assets/icon.png">
+<style>
+  :root{--bg:#0F1115;--card:#1C1E24;--text:#fff;--muted:#8E8E93;--border:#2C2E34;--accent:#0A84FF}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);padding:32px 18px 64px}
+  .wrap{max-width:760px;margin:0 auto}
+  a.back{display:inline-block;margin-bottom:18px;color:var(--accent);text-decoration:none}
+  h1{font-size:30px;margin:0 0 8px}
+  p.sub{color:var(--muted);font-size:14px;margin:0 0 20px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+  .card{display:block;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px;text-decoration:none;color:inherit}
+  .card:hover{border-color:var(--accent)}
+  .card-title{font-size:16px;font-weight:700;margin-bottom:6px}
+  .card-sub{font-size:13px;color:var(--muted);line-height:1.5}
+  .card-meta{font-size:12px;color:var(--muted);margin-top:8px}
+  input.search{width:100%;margin:0 0 16px;padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:var(--card);color:var(--text);font-size:15px}
+</style></head><body><div class="wrap">
+  <a class="back" href="/">← На главную</a>
+  <h1>Направления</h1>
+  <p class="sub">Все направления электричек Москвы и Подмосковья.</p>
+  <input class="search" id="q" placeholder="Поиск по направлению..." />
+  <div class="grid" id="grid">
+  <a class="card" href="/directions/bel/">
+    <div class="card-title">Белорусское направление</div>
+    <div class="card-sub">Белорусское направление: 47 станций, от Москва Белорусская до Бородино.</div>
+    <div class="card-meta">47 станций · 2 ветки</div>
+  </a>
+  <a class="card" href="/directions/gorky/">
+    <div class="card-title">Горьковское направление</div>
+    <div class="card-sub">Горьковское направление: 58 станций, от Москва Курская до Владимир.</div>
+    <div class="card-meta">58 станций · 3 ветки</div>
+  </a>
+  <a class="card" href="/directions/kaz_khod/">
+    <div class="card-title">Казанское направление</div>
+    <div class="card-sub">Казанское направление: от Казанского вокзала до Черусти и Вековки. 40 станций и ветка в Рязановку.</div>
+    <div class="card-meta">48 станций · 1 ветка · авторский текст</div>
+  </a>
+  <a class="card" href="/directions/kiev/">
+    <div class="card-title">Киевское направление</div>
+    <div class="card-sub">Киевское направление: 47 станций, от Москва Киевская до Калуга-1.</div>
+    <div class="card-meta">47 станций · 2 ветки</div>
+  </a>
+  <a class="card" href="/directions/kursk/">
+    <div class="card-title">Курское направление</div>
+    <div class="card-sub">Курское направление: 51 станций, от Москва Курская до Тула (Московский вокзал).</div>
+    <div class="card-meta">51 станция</div>
+  </a>
+  <a class="card" href="/directions/len/">
+    <div class="card-title">Ленинградское направление</div>
+    <div class="card-sub">Ленинградское направление: 43 станций, от Ленинградский вокзал до Тверь.</div>
+    <div class="card-meta">43 станции · 1 ветка</div>
+  </a>
+  <a class="card" href="/directions/pav/">
+    <div class="card-title">Павелецкое направление</div>
+    <div class="card-sub">Павелецкое направление: 46 станций, от Москва Павелецкая до Узуново.</div>
+    <div class="card-meta">46 станций · 1 ветка</div>
+  </a>
+  <a class="card" href="/directions/riga/">
+    <div class="card-title">Рижское направление</div>
+    <div class="card-sub">Рижское направление: 47 станций, от Москва Курская до Шаховская.</div>
+    <div class="card-meta">47 станций</div>
+  </a>
+  <a class="card" href="/directions/kaz/">
+    <div class="card-title">Рязанское направление</div>
+    <div class="card-sub">Рязанское направление от Казанского вокзала до Рязани-1: 69 станций, 12 экспресс-остановок, парковки, Wi-Fi и тарифные зоны от 0.</div>
+    <div class="card-meta">82 станции · 2 ветки · авторский текст</div>
+  </a>
+  <a class="card" href="/directions/sav/">
+    <div class="card-title">Савёловское направление</div>
+    <div class="card-sub">Савёловское направление: 57 станций, от Савёловский вокзал до Савёлово.</div>
+    <div class="card-meta">57 станций · 2 ветки</div>
+  </a>
+  <a class="card" href="/directions/yar/">
+    <div class="card-title">Ярославское направление</div>
+    <div class="card-sub">Ярославское направление: 65 станций, от Ярославский вокзал до Балакирево.</div>
+    <div class="card-meta">65 станций · 3 ветки</div>
+  </a></div>
+</div>
+<script>
+  var q = document.getElementById('q');
+  var cards = Array.from(document.querySelectorAll('.card'));
+  q.addEventListener('input', function(){
+    var v = q.value.trim().toLowerCase();
+    cards.forEach(function(c){
+      c.style.display = !v || c.textContent.toLowerCase().includes(v) ? '' : 'none';
+    });
+  });
+</script>
+</body></html>

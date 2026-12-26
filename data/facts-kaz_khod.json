@@ -1,0 +1,382 @@
+{
+  "id": "kaz_khod",
+  "name": "Казанское направление",
+  "firstStation": "Люберцы-1",
+  "lastStation": "Вековка",
+  "stationCount": 40,
+  "stats": {
+    "total": 40,
+    "hubs": 0,
+    "express": 7,
+    "accessibleFull": 0,
+    "accessiblePartial": 40,
+    "withParking": 0,
+    "withWifi": 0,
+    "withWc": 0,
+    "withTroika": 1
+  },
+  "stationsSample": [
+    {
+      "name": "Люберцы-1",
+      "zone": 3,
+      "express": true,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": true
+    },
+    {
+      "name": "Люберцы-2",
+      "zone": 3,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Коренёво",
+      "zone": 4,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Овражки",
+      "zone": 4,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Родники",
+      "zone": 4,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Вялки",
+      "zone": 4,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Хрипань",
+      "zone": 5,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "41 км",
+      "zone": 5,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Донино",
+      "zone": 5,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Игумново (49 км)",
+      "zone": 6,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "52 км",
+      "zone": 6,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Григорово",
+      "zone": 6,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Гжельские Источники (55 км)",
+      "zone": 6,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Гжель",
+      "zone": 7,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Игнатьево",
+      "zone": 7,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Кузяево",
+      "zone": 7,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Шевлягино",
+      "zone": 8,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Смолево",
+      "zone": 8,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Анциферово",
+      "zone": 9,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Подосинки",
+      "zone": 9,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Куровская",
+      "zone": 10,
+      "express": true,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Локомотивное депо (90 км)",
+      "zone": 10,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Беливо",
+      "zone": 10,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Авсюнино",
+      "zone": 11,
+      "express": true,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Заполицы",
+      "zone": 12,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Запутная",
+      "zone": 12,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Шатурторф",
+      "zone": 13,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Шатура",
+      "zone": 13,
+      "express": true,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Ботино",
+      "zone": 14,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Кривандино",
+      "zone": 14,
+      "express": true,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Туголесье",
+      "zone": 15,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Воймежный",
+      "zone": 15,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Черусти",
+      "zone": 16,
+      "express": true,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Струя",
+      "zone": 17,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Тасин",
+      "zone": 17,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Ильичёв",
+      "zone": 17,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Торфопродукт",
+      "zone": 17,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Мильцево",
+      "zone": 17,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Нечаевская",
+      "zone": 17,
+      "express": false,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    },
+    {
+      "name": "Вековка",
+      "zone": 19,
+      "express": true,
+      "hub": false,
+      "wheelchair": "partial",
+      "troika": false
+    }
+  ],
+  "fareSamples": [
+    {
+      "from": "Люберцы-1",
+      "to": "Люберцы-2",
+      "rubles": 139
+    },
+    {
+      "from": "Люберцы-1",
+      "to": "Вялки",
+      "rubles": 178
+    },
+    {
+      "from": "Люберцы-1",
+      "to": "Игумново (49 км)",
+      "rubles": 256
+    },
+    {
+      "from": "Люберцы-1",
+      "to": "Игнатьево",
+      "rubles": 295
+    },
+    {
+      "from": "Люберцы-1",
+      "to": "Анциферово",
+      "rubles": 373
+    },
+    {
+      "from": "Люберцы-1",
+      "to": "Беливо",
+      "rubles": 412
+    },
+    {
+      "from": "Люберцы-1",
+      "to": "Шатурторф",
+      "rubles": 529
+    },
+    {
+      "from": "Люберцы-1",
+      "to": "Воймежный",
+      "rubles": 607
+    }
+  ]
+}

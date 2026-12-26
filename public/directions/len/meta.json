@@ -1,0 +1,15 @@
+{
+  "id": "len",
+  "name": "Ленинградское направление",
+  "shortDescription": "Ленинградское направление: 43 станций, от Ленинградский вокзал до Тверь.",
+  "stationCount": 43,
+  "branchCount": 1,
+  "lineIds": [
+    "len",
+    "len_konakovo"
+  ],
+  "firstStation": "Ленинградский вокзал",
+  "lastStation": "Тверь",
+  "generatedAt": "2026-12-26T11:59:34.168Z",
+  "proseSource": "auto"
+}

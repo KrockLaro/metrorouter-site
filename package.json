@@ -1,0 +1,16 @@
+{
+  "name": "metrorouter-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gen:stations": "node scripts/generate-stations.mjs",
+    "gen:direction": "node scripts/generate-direction.mjs",
+    "gen:qr": "node scripts/generate-qr.mjs",
+    "gen:sitemap": "node scripts/generate-sitemap.mjs"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "dotenv": "^18.0.10",
+    "qrcode": "^1.5.4"
+  }
+}

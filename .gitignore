@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Env / secrets
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Large binary — APK хостится в GitHub Releases
+public/assets/app/*.apk
+*.apk
+
+# PDF-исходники (не нужны на сайте)
+docs/*.pdf

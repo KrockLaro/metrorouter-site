@@ -1,0 +1,16 @@
+{
+  "id": "bel",
+  "name": "Белорусское направление",
+  "shortDescription": "Белорусское направление: 47 станций, от Москва Белорусская до Бородино.",
+  "stationCount": 47,
+  "branchCount": 2,
+  "lineIds": [
+    "bel",
+    "bel_usovo",
+    "bel_zven"
+  ],
+  "firstStation": "Москва Белорусская",
+  "lastStation": "Бородино",
+  "generatedAt": "2026-12-26T11:59:14.160Z",
+  "proseSource": "auto"
+}

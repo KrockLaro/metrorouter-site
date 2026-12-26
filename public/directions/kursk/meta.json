@@ -1,0 +1,14 @@
+{
+  "id": "kursk",
+  "name": "Курское направление",
+  "shortDescription": "Курское направление: 51 станций, от Москва Курская до Тула (Московский вокзал).",
+  "stationCount": 51,
+  "branchCount": 0,
+  "lineIds": [
+    "kursk"
+  ],
+  "firstStation": "Москва Курская",
+  "lastStation": "Тула (Московский вокзал)",
+  "generatedAt": "2026-12-26T12:00:06.459Z",
+  "proseSource": "auto"
+}

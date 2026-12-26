@@ -1,0 +1,16 @@
+{
+  "id": "kiev",
+  "name": "Киевское направление",
+  "shortDescription": "Киевское направление: 47 станций, от Москва Киевская до Калуга-1.",
+  "stationCount": 47,
+  "branchCount": 2,
+  "lineIds": [
+    "kiev",
+    "kiev_novoperedelkino",
+    "kiev_aero"
+  ],
+  "firstStation": "Москва Киевская",
+  "lastStation": "Калуга-1",
+  "generatedAt": "2026-12-26T11:59:53.595Z",
+  "proseSource": "auto"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "kaz_khod",
+  "name": "Казанское направление",
+  "shortDescription": "Казанское направление: от Казанского вокзала до Черусти и Вековки. 40 станций и ветка в Рязановку.",
+  "stationCount": 48,
+  "branchCount": 1,
+  "lineIds": [
+    "kaz_khod",
+    "kaz_ryazanovka"
+  ],
+  "firstStation": "Люберцы-1",
+  "lastStation": "Вековка",
+  "generatedAt": "2026-12-26T12:09:05.632Z",
+  "proseSource": "external"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "yar",
+  "name": "Ярославское направление",
+  "shortDescription": "Ярославское направление: 65 станций, от Ярославский вокзал до Балакирево.",
+  "stationCount": 65,
+  "branchCount": 3,
+  "lineIds": [
+    "yar",
+    "yar_monino",
+    "yar_fryazino",
+    "yar_krasnoarmeysk"
+  ],
+  "firstStation": "Ярославский вокзал",
+  "lastStation": "Балакирево",
+  "generatedAt": "2026-12-26T11:59:01.668Z",
+  "proseSource": "auto"
+}

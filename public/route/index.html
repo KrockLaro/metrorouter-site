@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Маршрут — Маршрутизатор</title>
+  <link rel="icon" href="/assets/icon.png" />
+  <style>
+    :root{--bg:#0F1115;--card:#1C1E24;--text:#fff;--muted:#8E8E93;--border:#2C2E34;--accent:#0A84FF;--ok:#34C759}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;display:flex;align-items:flex-start;justify-content:center;padding:32px 18px}
+    .wrap{width:100%;max-width:480px}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:20px;margin-bottom:14px}
+    .kicker{font-size:11px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+    .row{display:flex;align-items:center;gap:10px;margin:8px 0}
+    .dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+    .from{background:var(--ok)}.to{background:#FF3B30}
+    .station{font-size:17px;font-weight:600;line-height:1.3}
+    .meta{font-size:13px;color:var(--muted);line-height:1.5;margin:10px 0 16px}
+    .btn{display:block;padding:15px 16px;border-radius:14px;font-size:15.5px;font-weight:700;text-align:center;text-decoration:none;border:none;cursor:pointer;margin-bottom:10px}
+    .btn-ok{background:var(--ok);color:#0B1F0F}
+    .btn-primary{background:linear-gradient(135deg,#1A73E8,#0A84FF);color:#fff}
+    .btn-secondary{background:transparent;color:#fff;border:1px solid var(--border)}
+    .hint{font-size:12px;color:var(--muted);text-align:center;line-height:1.5;margin-top:8px}
+    a.back{display:inline-block;margin-bottom:16px;color:var(--accent);text-decoration:none}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="/">← На главную</a>
+
+    <section class="card" id="route-card">
+      <p class="kicker">Маршрут</p>
+      <div class="row"><span class="dot from"></span><span class="station" id="route-from">—</span></div>
+      <div class="row"><span class="dot to"></span><span class="station" id="route-to">—</span></div>
+      <p class="meta" id="route-meta">Откройте маршрут в приложении.</p>
+
+      <a id="open-app" class="btn btn-ok" href="#">Открыть в приложении</a>
+      <a class="btn btn-primary" href="/install/">Скачать приложение</a>
+      <div class="hint" id="open-hint">На Android с установленным приложением ссылка открывается сразу в нём.</div>
+    </section>
+  </div>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(location.search);
+      var from = params.get('from') || params.get('from_id') || '';
+      var to   = params.get('to')   || params.get('to_id')   || '';
+      var depart = params.get('depart') || params.get('depart_at') || '';
+
+      if (!from || !to) {
+        document.getElementById('route-meta').textContent = 'В ссылке не указаны станции. Откройте маршрут в приложении или выберите станции вручную.';
+        document.getElementById('open-app').style.display = 'none';
+        return;
+      }
+
+      var NAMES = {
+        m_pav:'Москва Павелецкая', m_kursk:'Москва Курская', m_kiev:'Москва Киевская',
+        m_bel:'Москва Белорусская', m_sav:'Савёловский вокзал', m_riga:'Москва Рижская',
+        m_kaz:'Казанский вокзал', m_yar:'Ярославский вокзал', m_len:'Ленинградский вокзал',
+        ploshchad_trekh_vokzalov:'Площадь трёх вокзалов', lyubertsy1:'Люберцы-1',
+        malakhovka:'Малаховка', odintsovo:'Одинцово', lobnya:'Лобня', mytishchi:'Мытищи',
+        pushkino:'Пушкино', khimki:'Химки', podolsk:'Подольск', nakhabino:'Нахабино',
+        zheleznodorozhnaya:'Железнодорожная', fryazino:'Фрязино', schelkovo:'Щёлково',
+        monino:'Монино', domodedovo:'Домодедово'
+      };
+      function pretty(id){ return NAMES[id] || id; }
+
+      document.getElementById('route-from').textContent = pretty(from);
+      document.getElementById('route-to').textContent = pretty(to);
+
+      var meta = [];
+      if (depart) meta.push('Отправление в ' + depart);
+      meta.push('Нажмите кнопку ниже, чтобы открыть маршрут в приложении');
+      document.getElementById('route-meta').textContent = meta.join(' · ');
+
+      var q = location.search || '';
+      var intentUrl = 'intent://route' + q +
+        '#Intent;scheme=metro-router;package=com.krocklaro.metrorouter;end';
+      var schemeUrl = 'metro-router://route' + q;
+
+      var ua = navigator.userAgent || '';
+      var isAndroid = /Android/i.test(ua);
+      var isIOS = /iPhone|iPad|iPod/i.test(ua);
+
+      var openEl = document.getElementById('open-app');
+      if (isAndroid) {
+        openEl.href = intentUrl;
+      } else {
+        openEl.href = schemeUrl;
+        var hint = document.getElementById('open-hint');
+        if (hint) {
+          hint.textContent = isIOS
+            ? 'На iOS приложение пока не поддерживается — доступна только Android-версия.'
+            : 'Откроется приложение «Маршрутизатор», если оно установлено.';
+        }
+      }
+    })();
+  </script>
+</body>
+</html>

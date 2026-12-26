@@ -1,0 +1,15 @@
+{
+  "id": "pav",
+  "name": "Павелецкое направление",
+  "shortDescription": "Павелецкое направление: 46 станций, от Москва Павелецкая до Узуново.",
+  "stationCount": 46,
+  "branchCount": 1,
+  "lineIds": [
+    "pav",
+    "pav_aero_sub"
+  ],
+  "firstStation": "Москва Павелецкая",
+  "lastStation": "Узуново",
+  "generatedAt": "2026-12-26T11:59:07.729Z",
+  "proseSource": "auto"
+}
