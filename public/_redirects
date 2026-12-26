@@ -1,8 +1,0 @@
-<<<<<<< HEAD
-/route         /route/index.html 200
-/route/        /route/index.html 200
-/station/:id   /station/:id/index.html 200
-/direction/:id /directions/:id/index.html 200
-=======
-/route /index.html 200
->>>>>>> c25a819a785e1cc5abe7b4cebfe91319a1625a52
